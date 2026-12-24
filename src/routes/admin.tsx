@@ -96,14 +96,14 @@ const modules = [
   { label: "Navigation", icon: Navigation, to: "/admin/navigation" as const },
   { label: "Messages", icon: Mail, to: "/admin/messages" as const },
   {
-    label: "Certifications & Attestations",
-    icon: Award,
-    to: "/admin/certifications" as const,
-  },
-  {
     label: "Mes cours & Ressources",
     icon: BookOpen,
     to: "/admin/resources" as const,
+  },
+  {
+    label: "Certifications & Attestations",
+    icon: Award,
+    to: "/admin/certifications" as const,
   },
 ];
 
